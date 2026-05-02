@@ -1,0 +1,136 @@
+<body>
+
+<nav>
+  <a href="/" class="nav-logo"><img src="/wp-content/uploads/2025/08/2you-logo.png" alt="2you.io" class="nav-logo-img"></a>
+  <ul class="nav-links">
+    <li><a href="/2k8s/">2k8s</a></li>
+    <li><a href="/2cdn/">2cdn</a></li>
+    <li><a href="/solutions/">Solutions</a></li>
+    
+  </ul>
+  <a href="/request-access" class="nav-cta">Request access →</a>
+</nav>
+
+<div class="page-header">
+  <span class="page-tag">Product · 2cdn</span>
+  <h1>Cloud-native content delivery<br>on <em>2k8s</em>.</h1>
+  <p class="hero-body">
+    Traditional CDN software runs as a monolithic stack on dedicated infrastructure, with its own deployment tooling, monitoring, and lifecycle management at every site. 2cdn takes a different approach — it is built natively on the 2k8s platform, running as containerized workloads orchestrated, observed, and managed through the same Kubernetes-based control plane that runs the rest of the distributed footprint.
+    <span class="para-break">
+    <strong>The result is a CDN that inherits the operational model of the platform underneath</strong>: centralized configuration, integrated observability, programmable routing, tenant isolation, and consistent software delivery across every node — without a separate management layer for content delivery.
+    </span>
+  </p>
+</div>
+
+<section class="cards-section">
+  <div class="section-header">
+    <span class="section-label">How it works</span>
+    <h2 class="section-title">Six capabilities. One delivery platform.</h2>
+  </div>
+  <div class="cards-grid-wrap">
+  <div class="cards-grid">
+
+    <!-- Card 01 -->
+    <div class="solution-card">
+      <div class="card-accent"></div>
+      <div class="card-top">
+        <span class="card-number">01</span>
+      </div>
+      <h2>2k8s inside</h2>
+      <p>2cdn runs as a set of containerized workloads on the 2k8s platform. Each CDN node — its caching engine, delivery services, and supporting functions — is packaged and deployed through the same Kubernetes API used for other distributed applications on the platform. New features and updates are packaged once and rolled out everywhere through standard 2k8s orchestration, with staged rollouts and per-node targeting where needed.</p>
+      <p>Kubernetes provides a uniform orchestration layer at each site, keeping caching and delivery services healthy and manageable across the footprint — restarting failed components, applying updates consistently, and maintaining the desired state over time. The container-based design also makes it straightforward to run 2cdn alongside other edge applications, sharing infrastructure efficiently while keeping the delivery software isolated and portable. 2cdn does not carry its own deployment tooling, configuration distribution, or lifecycle management — it relies on the platform for all of these.</p>
+    </div>
+
+    <!-- Card 02 -->
+    <div class="solution-card">
+      <div class="card-accent"></div>
+      <div class="card-top">
+        <span class="card-number">02</span>
+      </div>
+      <h2>A programmable edge, not just a cache</h2>
+      <p>Content delivery increasingly requires more than caching and serving. Access policies must be enforced, streams must be adapted to device and network conditions, and security and compliance functions must execute in real time at the edge. 2cdn supports this through application enablement directly at the CDN edge — both in-process logic running alongside the delivery engine and Kubernetes-based microservices deployed as companion workloads through 2k8s.</p>
+      <p>Typical edge applications include token-based content security, dynamic video adaptation, on-the-fly packaging, server-side ad insertion, API protection, bot mitigation, and watermarking. Running these functions at the edge minimizes latency, reduces backhaul traffic, and enables providers to deliver customized services across a distributed footprint. By embedding these capabilities directly into the CDN fabric, 2cdn transforms the delivery layer from a static cache into a programmable delivery platform.</p>
+    </div>
+
+    <!-- Card 03 -->
+    <div class="solution-card">
+      <div class="card-accent"></div>
+      <div class="card-top">
+        <span class="card-number">03</span>
+      </div>
+      <h2>Managed from the cloud, deployed at the edge</h2>
+      <p>All 2cdn management runs through the 2k8s cloud-based control plane. Configurations, delivery policies, and software updates are defined once and automatically synchronized across every CDN node in the footprint. There is no per-site management interface and no need to access individual nodes for routine operations.</p>
+      <p>Because management is centralized in the platform, the operational model stays consistent as the footprint grows. New nodes are onboarded through 2k8s and receive their full configuration automatically, whether the deployment spans a handful of locations or a globally distributed estate.</p>
+    </div>
+
+    <!-- Card 04 -->
+    <div class="solution-card">
+      <div class="card-accent"></div>
+      <div class="card-top">
+        <span class="card-number">04</span>
+      </div>
+      <h2>CDN observability through the platform</h2>
+      <p>2cdn does not ship its own monitoring stack. Delivery metrics, cache performance data, and application logs flow through the 2k8s observability backend — the same managed, scalable infrastructure used for all platform workloads. CDN-specific telemetry is aggregated, normalized, and accessible through standard API endpoints, with the same tenant-scoped isolation and CRD-based alerting available to any 2k8s application.</p>
+      <p>This eliminates the need for a parallel CDN monitoring system and ensures that delivery observability stays synchronized with the broader platform view. Operators and tenants can see CDN performance alongside other workload metrics in one operational surface, rather than correlating across separate systems.</p>
+    </div>
+
+    <!-- Card 05 -->
+    <div class="solution-card">
+      <div class="card-accent"></div>
+      <div class="card-top">
+        <span class="card-number">05</span>
+      </div>
+      <h2>Fully programmable, automation-ready</h2>
+      <p>2cdn is API-driven by design. Delivery configuration, deployment, monitoring, scaling, and application enablement are all accessible programmatically. This makes it straightforward to integrate CDN operations into existing CI/CD pipelines and infrastructure-as-code workflows, allowing tenants to manage their delivery configuration with the same tooling and practices they use for application deployment.</p>
+      <p>The API surface is the primary interface, designed for automation from the start rather than added onto a console-first management model.</p>
+    </div>
+
+    <!-- Card 06 -->
+    <div class="solution-card">
+      <div class="card-accent"></div>
+      <div class="card-top">
+        <span class="card-number">06</span>
+      </div>
+      <h2>Production-tested in multi-CDN delivery</h2>
+      <p>2cdn operates as part of the multi-CDN architectures used by leading streaming providers today. Through open APIs and standardized interfaces, it integrates alongside other CDN providers within unified delivery overlays — supporting coordinated routing, configuration, logging, and content security across the delivery chain.</p>
+      <p>The platform also connects directly with origin infrastructure, ensuring efficient content flow from source to edge across globally distributed environments. 2cdn is designed to fit within existing delivery ecosystems and complement them, not to require a wholesale replacement of the current architecture.</p>
+    </div>
+
+  </div>
+  </div>
+
+  <div class="cross-links">
+    <a href="/2k8s/" class="cross-link">
+      <div class="cross-link-text">
+        <span class="cross-link-label">Product</span>
+        <span class="cross-link-title">2k8s — Managed Kubernetes for distributed infrastructure</span>
+      </div>
+      <span class="cross-link-arrow">→</span>
+    </a>
+    <a href="/solutions/" class="cross-link">
+      <div class="cross-link-text">
+        <span class="cross-link-label">Solutions</span>
+        <span class="cross-link-title">Where 2you fits in your infrastructure</span>
+      </div>
+      <span class="cross-link-arrow">→</span>
+    </a>
+  </div>
+
+</section>
+
+
+<div class="bottom-cta">
+  <h2 class="bottom-cta-title">Ready to see what 2you can do for your infrastructure?</h2>
+  <p class="bottom-cta-body">Tell us what you're working on. We'll show you how the platform fits.</p>
+  <div class="bottom-cta-actions">
+    <a href="/request-access" class="btn-primary">Request access</a>
+    <a href="/talk-to-expert" class="btn-secondary">Talk to an expert</a>
+  </div>
+</div>
+
+<div class="footer-rule">
+  <p>© 2026 2you.io · All rights reserved</p>
+  <p><a href="/2k8s/" style="color:inherit;text-decoration:none">2k8s</a> · <a href="/2cdn/" style="color:inherit;text-decoration:none">2cdn</a> · <a href="/solutions/" style="color:inherit;text-decoration:none">Solutions</a></p>
+</div>
+
+</body>

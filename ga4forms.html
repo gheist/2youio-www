@@ -1,0 +1,9 @@
+<script>
+  jQuery(document).on('gform_confirmation_loaded', function(event, formId){
+    gtag('event', 'generate_lead', {
+      form_id: 1,
+      currency: 'USD',
+      value: 1
+    });
+  });
+</script>
