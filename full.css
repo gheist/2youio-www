@@ -29,7 +29,7 @@ nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; a
 .btn-secondary:hover { border-color: var(--ink-muted); color: var(--ink); }
 
 /* ======================== HOMEPAGE HERO ======================== */
-.hero { padding: 120px 2.5rem 80px; max-width: 1400px; margin: 0 auto; }
+.hero { padding: 100px 2.5rem 40px; max-width: 1400px; margin: 0 auto; }
 .hero-tag { display: inline-block; font-family: var(--mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-mid); background: var(--accent-light); border: 1px solid #a8d0f0; padding: 0.3rem 0.75rem; margin-bottom: 1.5rem; }
 .hero h1 { font-family: var(--display); font-size: clamp(2.4rem, 3.5vw, 3.4rem); font-weight: 800; line-height: 1.08; letter-spacing: -0.03em; color: var(--ink); margin-bottom: 1.5rem; max-width: 800px; }
 .hero h1 em { font-style: normal; color: var(--accent); }
@@ -47,8 +47,8 @@ nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; a
 .page-header .hero-body strong { color: var(--ink); font-weight: 500; }
 
 /* ======================== CATEGORY STRIP (HOMEPAGE) ======================== */
-.category-strip { background: var(--ink); color: var(--ground); padding: 1.75rem 2.5rem; text-align: center; }
-.category-strip p { font-family: var(--sans); font-size: 0.9375rem; font-weight: 300; max-width: 880px; margin: 0 auto; line-height: 1.7; }
+.category-strip { background: var(--ink); color: var(--ground); padding: 1.1rem 2.5rem; text-align: center; }
+.category-strip p { font-family: var(--sans); font-size: 0.9375rem; font-weight: 300; max-width: 1100px; margin: 0 auto; line-height: 1.55; text-wrap: balance; }
 .category-strip strong { font-weight: 500; color: #7ec4f0; }
 
 /* ======================== HOMEPAGE VALUE GRID ======================== */
